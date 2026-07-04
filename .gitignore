@@ -1,0 +1,21 @@
+# Environments
+venv/
+win_venv/
+env/
+.env
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.vscode/
+.idea/
+
+# Data and Models
+data/*.npz
+models/*.pth
+models/*.pkl
+models/*.npz
+results/*.csv
